@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    font-family: cursive;
+    font-size: 16px;
+    color: black;
+}
+.contenedorbody{
+    height: 100vh;
+    display: flex;
+}
+.main{
+    flex: 3;
+    padding: 40px;
+    background-color: aliceblue;
+    overflow-y: auto;
+}
+.menu{
+    flex: 1;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu ul {
+    list-style: none;
+    text-align: center;
+}
+.menu a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+.menu li{
+    margin: 20px 0;
+}
+.menu a:hover{
+    color: yellow;
+}
+h1{
+    text-align: center;
+}
+.img01{
+    display: block;
+    margin:  0 auto;
+    width: 150px;
+    height: auto;
+}
